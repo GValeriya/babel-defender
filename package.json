@@ -1,9 +1,9 @@
 {
-  "name": "babel-defender",
+  "name": "defender-game",
   "version": "1.0.0",
-  "description": "babel setup",
+  "description": "Browser based game",
   "keywords": [
-    "babel"
+    "game"
   ],
   "homepage": "https://github.com/GValeriya/babel-defender#readme",
   "bugs": {
